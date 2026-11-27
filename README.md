@@ -86,6 +86,64 @@ A, B, C, D, F үнэлгээ бүрийн GPA оноо болон дундаж �
 - Сахилгын зөрчилтэй болон зөрчилгүй тохиолдол
 - Буруу оролтын шалгалт
 
+### 5.4. A хэсэг — SURVIVED мутантуудын ангилал
+
+PIT-ийн анхны тайланд 63 мутантаас 17 нь KILLED, 46 нь SURVIVED болсон.
+
+Доорх хүснэгтэд 46 мутантыг эх кодын мөр болон PIT-ийн мутацийн дугаараар нь бүлэглэн ангилав.
+
+| Кодын мөр | PIT дугаар | Тоо | Мутацийн төрөл | Ангилал |
+|---|---|---:|---|---|
+| 20 | 3, 4 | 2 | Changed conditional boundary | Тест дутуу |
+| 23 | 1–4 | 4 | Return value, conditional boundary, removed conditional | Тест дутуу |
+| 24 | 1–4 | 4 | Removed conditional, conditional boundary, return value | Тест дутуу |
+| 25 | 1–4 | 4 | Removed conditional, return value, conditional boundary | Тест дутуу |
+| 26 | 1–4 | 4 | Removed conditional, return value, conditional boundary | Тест дутуу |
+| 27 | 1 | 1 | Replaced return value with empty string | Тест дутуу |
+| 36 | 1 | 1 | Changed switch default to first case | Тест дутуу |
+| 38 | 1 | 1 | Replaced addition with subtraction | Тест дутуу |
+| 40 | 1 | 1 | Replaced addition with subtraction | Тест дутуу |
+| 44 | 1 | 1 | Replaced double return with 0.0 | Тест дутуу |
+| 48 | 1, 4, 6 | 3 | Changed conditional boundary, removed conditional | Тест дутуу |
+| 51 | 1, 2 | 2 | Removed conditional (hasViolation) | Тест дутуу |
+| 52 | 1–7 | 7 | Return value, removed conditional, conditional boundary | Тест дутуу |
+| 53 | 1–7 | 7 | Return value, removed conditional, conditional boundary | Тест дутуу |
+| 54 | 1–4 | 4 | Return value, removed conditional, conditional boundary | Тест дутуу |
+| **Нийт** | | **46** | | **46 тест дутуу** |
+
+#### Мутантууд амьд үлдсэн шалтгаан
+
+**1. letterGrade() — 19 мутант**
+
+Анхны тестүүд онооны ангилал бүрээр зөв утга буцаж байгааг хангалттай шалгаагүй. Иймээс нөхцөлийн заагийг өөрчилсөн болон буцах утгыг хоосон мөр болгосон мутантууд амьд үлдсэн.
+
+Сайжруулалт: `letterGrade_exactBoundaryValues()` тестээр онооны заагууд болон A, B, C, D, F үнэлгээг `assertEquals()` ашиглан шалгасан.
+
+**2. gpa() — 4 мутант**
+
+Анхны тестүүд үнэлгээ бүрийн зөв оноо, арифметик үйлдэл болон буцах голч дүнг нарийн баталгаажуулаагүй.
+
+Сайжруулалт: `gpa_exactGradePoints()` тестээр онооны нийлбэр, дундаж болон үнэлгээ тус бүрийн зөв утгыг шалгасан.
+
+**3. scholarship() — 23 мутант**
+
+Анхны тестүүд GPA, кредитийн зааг, сахилгын зөрчил болон тэтгэлгийн 100, 70, 50, 0 гэсэн буцах утгуудыг хангалттай шалгаагүй.
+
+Сайжруулалт: `scholarship_exactBoundaryValues()` тестээр нөхцөл бүрийн яг зөв үр дүн болон буруу оролтыг шалгасан.
+
+#### Equivalent мутантын тухай
+
+Анхны тайланд амьд үлдсэн 46 мутант бүгд сайжруулсан тестүүдийн дараа KILLED болсон.
+
+Иймээс эдгээрийг Equivalent гэж ангилах үндэслэлгүй. Анх амьд үлдсэн шалтгаан нь тестийн шалгалтын сул тал байсан.
+
+**Эцсийн үр дүн:**
+
+- Baseline: KILLED 17, SURVIVED 46 — 27%
+- Improved: KILLED 63, SURVIVED 0 — 100%
+
+Энэ нь Line Coverage 100% байсан ч тестийн чанар хангалтгүй байж болдгийг харуулсан.
+
 ## 6. Сайжруулсан JUnit тестүүд
 
 `ScholarshipCalculatorTest.java` файлд 3 шинэ тест нэмсэн.
