@@ -146,7 +146,7 @@ PIT-ийн анхны тайланд 63 мутантаас 17 нь KILLED, 46 н
 
 ## 6. Сайжруулсан JUnit тестүүд
 
-`ScholarshipCalculatorTest.java` файлд 3 шинэ тест нэмсэн.
+`ScholarshipCalculatorTest.java` файлд 4 шинэ тест нэмсэн.
 
 ### 6.1. letterGrade_exactBoundaryValues()
 
@@ -162,11 +162,18 @@ A, B, C, D, F үнэлгээний GPA оноо болон олон үнэлгэ
 
 Тестүүдэд `assertEquals()`, `assertThrows()`, `assertAll()` ашигласан.
 
+### 6.4. scholarship_zeroGpaIsValid()
+
+GPA = 0.0 нь зөвшөөрөгдсөн зааг утга болохыг
+шалгасан. Ингэснээр 48-р мөрийн сүүлийн
+SURVIVED мутантыг KILLED болгож,
+Mutation Score 100% хүрсэн.
+
 ## 7. Сайжруулсан туршилтын үр дүн
 
 Maven:
 
-- Tests run: 9
+- Tests run: 10
 - Failures: 0
 - Errors: 0
 - Skipped: 0
@@ -188,7 +195,7 @@ PIT:
 
 | Үзүүлэлт | Baseline | Improved |
 |---|---:|---:|
-| JUnit тестийн тоо | 6 | 9 |
+| JUnit тестийн тоо | 6 | 10 |
 | Line Coverage | 100% | 100% |
 | Branch Coverage | 92.7% | 100% |
 | PIT нийт мутант | 63 | 63 |
@@ -229,11 +236,11 @@ mvn org.pitest:pitest-maven:mutationCoverage
 
 Анхны 6 тест бүх мөрийг ажиллуулсан боловч 63 мутантаас зөвхөн 17-г илрүүлсэн.
 
-Үүний дараа зааг утга, яг зөв буцах утга болон буруу оролтыг шалгах 3 нэмэлт тест бичсэн.
+Үүний дараа зааг утга, яг зөв буцах утга болон буруу оролтыг шалгах 4 нэмэлт тест бичсэн.
 
 Үр дүнд нь:
 
-- JUnit-ийн 9 тест бүгд амжилттай болсон.
+- JUnit-ийн 10 тест бүгд амжилттай болсон.
 - Branch Coverage 100% хүрсэн.
 - PIT-ийн 63 мутант бүгд KILLED болсон.
 - Mutation Score 100% хүрсэн.
