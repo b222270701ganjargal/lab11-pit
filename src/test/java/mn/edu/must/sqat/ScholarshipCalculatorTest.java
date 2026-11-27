@@ -131,4 +131,9 @@ void scholarship_exactBoundaryValues() {
     );
 }
 
+@Test
+void scholarship_zeroGpaIsValid() {
+    assertEquals(0, calc.scholarship(0.0, 0, false));
+}
+
 }
