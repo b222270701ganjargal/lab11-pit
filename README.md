@@ -5,6 +5,26 @@
 **Сэдэв:** Mutation Testing — JUnit 5, JaCoCo, PIT  
 **Оюутны нэр, код:** Г.Ганжаргал , B222270701
 
+
+## Орчны хувилбарын шалгалт
+
+### java -version
+
+```text
+openjdk version "17.0.8.1" 2023-08-24
+OpenJDK Runtime Environment Temurin-17.0.8.1+1 (build 17.0.8.1+1)
+OpenJDK 64-Bit Server VM Temurin-17.0.8.1+1 (build 17.0.8.1+1, mixed mode, sharing)
+```
+
+### mvn -version
+
+```text
+Apache Maven 3.10.0
+Maven home: C:\tools\apache-maven-3.10.0-bin\apache-maven-3.10.0
+Java version: 17.0.8.1, vendor: Eclipse Adoptium
+OS name: "windows 11", arch: "amd64"
+```
+  
 ## 1. Зорилго
 
 PIT Mutation Testing ашиглан JUnit тестүүдийн чанарыг үнэлэх, амьд үлдсэн мутантуудыг илрүүлэх, тестүүдийг сайжруулж mutation score-ийг нэмэгдүүлэх.
